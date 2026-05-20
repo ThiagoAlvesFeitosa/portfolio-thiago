@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# Portfolio Thiago
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um portfólio moderno e responsivo desenvolvido com **React 19**, **Tailwind CSS** e componentes **Radix UI**.
 
-## Available Scripts
+## 🚀 Tecnologias
 
-In the project directory, you can run:
+- **React 19** - Framework JavaScript
+- **Tailwind CSS** - Estilização
+- **Radix UI** - Componentes acessíveis
+- **React Router** - Navegação
+- **Axios** - Requisições HTTP
 
-### `npm start`
+## 📋 Pré-requisitos
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Node.js 18+ instalado
+- Yarn ou npm
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🔧 Instalação
 
-### `npm test`
+```bash
+# Clone o repositório
+git clone https://github.com/ThiagoAlvesFeitosa/portfolio-thiago.git
+cd portfolio-thiago
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# Instale as dependências
+yarn install
+```
 
-### `npm run build`
+## ▶️ Executar Localmente
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+yarn start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+A aplicação abrirá em `http://localhost:3000`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🏗️ Build para Produção
 
-### `npm run eject`
+```bash
+yarn build
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🌐 Deploy
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+O projeto está configurado para deploy automático no **Vercel**. Qualquer push para o repositório acionará um novo deploy.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**URL de Produção**: [portfolio-thiago-five.vercel.app](https://portfolio-thiago-five.vercel.app)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Estrutura do Projeto
 
-## Learn More
+```
+portfolio-thiago/
+├── src/              # Código fonte
+├── public/           # Arquivos estáticos
+├── package.json      # Dependências
+└── vercel.json       # Configuração Vercel
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📝 Scripts Disponíveis
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- `yarn start` - Inicia o servidor de desenvolvimento
+- `yarn build` - Cria build para produção
+- `yarn test` - Executa testes
 
-### Code Splitting
+## 📧 Contato
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Para dúvidas ou sugestões, entre em contato através do portfólio.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Desenvolvido por Thiago Alves** ✨
